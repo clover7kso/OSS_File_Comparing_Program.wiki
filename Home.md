@@ -1,5 +1,4 @@
-# Welcome to the OSS_File_Comparing_Program wiki!
-# It is the program that compare files' information on Linux or Ubuntu!!
+# Welcome to the OSS_File_Comparing_Program wiki! It is the program that compare files' information on Linux or Ubuntu!!
 
 ## -파일 두개의 정보를 불러올 변수
 struct stat stat1, stat2;
